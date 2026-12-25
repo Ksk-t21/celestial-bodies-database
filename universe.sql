@@ -281,15 +281,37 @@ INSERT INTO public.comet VALUES (3, 'Churyumov-Gerasimenko', 1, 6.45, true);
 INSERT INTO public.galaxy VALUES (1, 'Milky Way', 'Barred Spiral', 0.00, true);
 INSERT INTO public.galaxy VALUES (2, 'Andromeda', 'Spiral', 2.50, false);
 INSERT INTO public.galaxy VALUES (3, 'Triangulum', 'Spiral', 2.73, false);
+INSERT INTO public.galaxy VALUES (10, 'Sombrero', 'Spiral', 31.00, false);
+INSERT INTO public.galaxy VALUES (11, 'Whirlpool', 'Spiral', 31.00, false);
+INSERT INTO public.galaxy VALUES (12, 'Pinwheel', 'Spiral', 21.00, false);
 
 
 --
 -- Data for Name: moon; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.moon VALUES (4, 'Moon', 3, 1737, true);
+INSERT INTO public.moon VALUES (6, 'Deimos', 2, 6, false);
 INSERT INTO public.moon VALUES (5, 'Phobos', 2, 11, false);
-INSERT INTO public.moon VALUES (6, 'Deimos', 1, 6, false);
+INSERT INTO public.moon VALUES (4, 'Moon', 3, 1737, true);
+INSERT INTO public.moon VALUES (29, 'Triton', 13, 1353, true);
+INSERT INTO public.moon VALUES (30, 'Miranda', 14, 236, true);
+INSERT INTO public.moon VALUES (31, 'Umbriel', 14, 585, true);
+INSERT INTO public.moon VALUES (32, 'Ariel', 14, 579, true);
+INSERT INTO public.moon VALUES (33, 'Oberon', 14, 761, true);
+INSERT INTO public.moon VALUES (34, 'Titania', 14, 788, true);
+INSERT INTO public.moon VALUES (35, 'Mimas', 15, 198, true);
+INSERT INTO public.moon VALUES (36, 'Enceladus', 15, 252, true);
+INSERT INTO public.moon VALUES (37, 'Tethys', 15, 531, true);
+INSERT INTO public.moon VALUES (38, 'Dione', 15, 561, true);
+INSERT INTO public.moon VALUES (39, 'Iapetus', 15, 735, true);
+INSERT INTO public.moon VALUES (40, 'Rhea', 15, 764, true);
+INSERT INTO public.moon VALUES (41, 'Titan', 15, 2575, true);
+INSERT INTO public.moon VALUES (42, 'Himalia', 16, 70, false);
+INSERT INTO public.moon VALUES (43, 'Amalthea', 16, 84, false);
+INSERT INTO public.moon VALUES (44, 'Callisto', 16, 2410, true);
+INSERT INTO public.moon VALUES (45, 'Ganymede', 16, 2634, true);
+INSERT INTO public.moon VALUES (46, 'Europa', 16, 1561, true);
+INSERT INTO public.moon VALUES (47, 'Io', 16, 1822, true);
 
 
 --
@@ -299,6 +321,15 @@ INSERT INTO public.moon VALUES (6, 'Deimos', 1, 6, false);
 INSERT INTO public.planet VALUES (1, 'Mercury', 1, 2440, 87.97, false);
 INSERT INTO public.planet VALUES (2, 'Mars', 1, 6789, 686.98, false);
 INSERT INTO public.planet VALUES (3, 'Earth', 1, 6371, 365.26, true);
+INSERT INTO public.planet VALUES (13, 'Neptune', 1, 24622, 60182.00, false);
+INSERT INTO public.planet VALUES (14, 'Uranus', 1, 25362, 30688.50, false);
+INSERT INTO public.planet VALUES (15, 'Saturn', 1, 58232, 10759.22, false);
+INSERT INTO public.planet VALUES (16, 'Jupiter', 1, 69911, 4332.59, false);
+INSERT INTO public.planet VALUES (19, 'Venus', 1, 6052, 224.70, false);
+INSERT INTO public.planet VALUES (21, 'Proxima d', 2, NULL, 5.12, false);
+INSERT INTO public.planet VALUES (22, 'Proxima b', 2, NULL, 11.19, false);
+INSERT INTO public.planet VALUES (23, 'TRAPPIST-1f', 9, 6658, 9.21, false);
+INSERT INTO public.planet VALUES (24, 'TRAPPIST-1e', 9, 5861, 6.10, false);
 
 
 --
@@ -308,6 +339,9 @@ INSERT INTO public.planet VALUES (3, 'Earth', 1, 6371, 365.26, true);
 INSERT INTO public.star VALUES (1, 'Sun', 1, 5772, 1.00, true);
 INSERT INTO public.star VALUES (2, 'Proxima Centauri', 1, 3040, 0.12, false);
 INSERT INTO public.star VALUES (3, 'Sirius', 1, 9940, 2.06, true);
+INSERT INTO public.star VALUES (9, 'TRAPPIST-1', 1, 2566, 0.09, false);
+INSERT INTO public.star VALUES (11, 'Betelgeuse', 1, 3600, 16.50, true);
+INSERT INTO public.star VALUES (12, 'Vega', 1, 9600, 2.14, true);
 
 
 --
@@ -321,28 +355,28 @@ SELECT pg_catalog.setval('public.comet_comet_id_seq', 3, true);
 -- Name: galaxy_galaxy_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.galaxy_galaxy_id_seq', 6, true);
+SELECT pg_catalog.setval('public.galaxy_galaxy_id_seq', 12, true);
 
 
 --
 -- Name: moon_moon_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.moon_moon_id_seq', 25, true);
+SELECT pg_catalog.setval('public.moon_moon_id_seq', 47, true);
 
 
 --
 -- Name: planet_planet_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.planet_planet_id_seq', 12, true);
+SELECT pg_catalog.setval('public.planet_planet_id_seq', 24, true);
 
 
 --
 -- Name: star_satr_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.star_satr_id_seq', 6, true);
+SELECT pg_catalog.setval('public.star_satr_id_seq', 12, true);
 
 
 --
